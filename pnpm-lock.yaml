@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@nymproject/mix-fetch':
-        specifier: 3.0.4
-        version: 3.0.4
+        specifier: 3.1.0
+        version: 3.1.0
       fake-indexeddb:
         specifier: ^6.2.5
         version: 6.2.5
@@ -250,11 +250,12 @@ packages:
     resolution: {integrity: sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==}
     engines: {node: '>= 20.19.0'}
 
-  '@nymproject/mix-fetch@3.0.4':
-    resolution: {integrity: sha512-Q+hq7ZEmPmyVgEAteRLFFBK+fxKaGLFYH86LxbAyD+oMLmptQufb0JNG7gNmR3H8SiIeir6R2F3cVSnZSnEk2A==}
+  '@nymproject/mix-fetch@3.1.0':
+    resolution: {integrity: sha512-nkNsIrH73NUGHT3+Zn0zk33GSO59twOGS5hc+EbleCKyznD6kKSu7KnCcnnDN+2WDrGaFkezBqxa/lb94OwEPg==}
 
-  '@nymproject/mix-tunnel@0.3.4':
-    resolution: {integrity: sha512-xO3kCelvCb4U6/zqhENmPz2LU3wASK2ybalk1L8iYYor0OXHmV6ZTQyeU6O5o6evmP24UhUYD36ZqT6oMZ7lAA==}
+  '@nymproject/mix-tunnel@0.3.5':
+    resolution: {integrity: sha512-XO+1Wtmj5jflGhBKBUeAWNU+3ADgcnAeJwgzglysZc0cW3dLA0q7gmEKKKDQMC2SE3t51fnPlwrYlANsZ3kvOA==}
+    engines: {node: '>=22'}
 
   esbuild@0.24.2:
     resolution: {integrity: sha512-+9egpBW8I3CD5XPe0n6BfT5fxLzxrlDzqydF3aviG+9ni1lDC/OvMHcxqEFV0+LANZG5R1bFMWfUrjVsdwxJvA==}
@@ -447,11 +448,13 @@ snapshots:
 
   '@noble/hashes@2.4.0': {}
 
-  '@nymproject/mix-fetch@3.0.4':
+  '@nymproject/mix-fetch@3.1.0':
     dependencies:
-      '@nymproject/mix-tunnel': 0.3.4
+      '@nymproject/mix-tunnel': 0.3.5
 
-  '@nymproject/mix-tunnel@0.3.4': {}
+  '@nymproject/mix-tunnel@0.3.5':
+    dependencies:
+      fake-indexeddb: 6.2.5
 
   esbuild@0.24.2:
     optionalDependencies:
