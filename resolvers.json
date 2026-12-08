@@ -1,9 +1,9 @@
 {
-  "npmVersion": "0.1.3",
-  "workerHash": "0xa1a1eb87e3afdc86f98224b89b9a3854a25d1f6e39bf662132bf9db62bedc3d7",
+  "npmVersion": "0.1.4",
+  "workerHash": "0xae9925211cf9bcba2c47ba6e09691e54f13fcfd6e794537ac168c1b5b390d983",
   "resolvers": [
-    "https://cdn.jsdelivr.net/npm/@nymproject/anon-rpc-worker@0.1.3/dist/nym-anon-rpc-worker.js",
-    "https://unpkg.com/@nymproject/anon-rpc-worker@0.1.3/dist/nym-anon-rpc-worker.js",
-    "https://raw.githubusercontent.com/nymtech/anon-rpc-worker/keccak/a1/a1eb87e3afdc86f98224b89b9a3854a25d1f6e39bf662132bf9db62bedc3d7"
+    "https://cdn.jsdelivr.net/npm/@nymproject/anon-rpc-worker@0.1.4/dist/nym-anon-rpc-worker.js",
+    "https://unpkg.com/@nymproject/anon-rpc-worker@0.1.4/dist/nym-anon-rpc-worker.js",
+    "https://raw.githubusercontent.com/nymtech/anon-rpc-worker/keccak/ae/9925211cf9bcba2c47ba6e09691e54f13fcfd6e794537ac168c1b5b390d983"
   ]
 }
